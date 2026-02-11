@@ -1,0 +1,34 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+*{
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+  font-family: "Fustat", sans-serif;
+} 
+
+body {
+  width: 100vw;     /* viewport width */
+  max-width: 100vw; /* prevents overflow */
+  overflow-x: hidden;
+  margin: 0;
+  padding: 0;
+}
+
+.container{
+  max-width: 1400px;
+  width: 100%;
+  margin: 0px auto;
+  padding:0px 15px;
+}
+
+.navbar-bottom-gradient-border {
+  border-bottom: 3px solid transparent;
+  border-image: linear-gradient(to right, transparent, #8C52FF, transparent) 1;
+}
+
+::-webkit-scrollbar {
+  display: none;
+}
